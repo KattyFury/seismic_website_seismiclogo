@@ -363,6 +363,12 @@
         box-shadow: 0 0 40px rgba(91,63,36,0.12);
       }
     }
+/* ONE HOVER RULE (owner 2026-12-03): accent fill on anything clickable. Nothing moves. Keep last. */
+@media (hover: hover) {
+  body :is(a[href], button:not(:disabled)):not(.active):not(.lang-active):not(.btn-solid):not(.pfp-delete-badge):not([style*="background"]):hover { background: var(--brown-soft) !important; color: #fff !important; }
+  body :is(a[href], button:not(:disabled)):not(.active):not(.lang-active):hover * { color: #fff !important; }
+  body .btn-solid:not(:disabled):hover { background: #000 !important; color: #fff !important; }
+}
   </style>
 </head>
 <body>
