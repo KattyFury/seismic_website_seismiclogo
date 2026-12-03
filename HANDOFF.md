@@ -2,6 +2,10 @@
 
 Web app to drop Seismic-community logos/PFPs (or your own) onto a photo: drag, pinch-zoom/rotate, add text, save/share the result.
 
+## Hover (2026-12-03, live)
+Buttons and links: brown fill + white text; the solid button turns black. Block at the end of the stylesheet; keep it last. Only a few elements mouse-over tested, no full visual pass.
+`CF_API_TOKEN` in keys.env was rejected on 2026-12-03 (authentication error); deployed with the machine's own wrangler login. Token still needs replacing.
+
 ## Stack
 
 - Static site — single `index.html` (HTML+CSS+JS inline, no build step, no framework) + `assets.js` for default asset config.
